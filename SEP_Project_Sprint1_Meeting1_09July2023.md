@@ -1,13 +1,13 @@
 Minutes of Meeting Log
 
-Subject: Minutes of Meeting 09/07/23
+Subject: Minutes of Meeting 09/07/23 11 a.m. - 12 p.m.
 
 Venue: Teleconference - Zoom
 
 Minutes taken by: Saumya Shah
 
 Attendee: 
-Khusboo Saraf,
+Khushboo Saraf,
 Payal Raj Chaudhary,
 Devanshi Patel,
 Priyanshi Yogeshkumar Patel,
