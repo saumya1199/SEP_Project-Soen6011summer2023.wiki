@@ -7,10 +7,10 @@ Venue: Teleconference - Zoom
 Minutes taken by: Saumya Shah
 
 Attendee: 
-Khusboo Saraf
-Payal Raj Chaudhary
-Devanshi Patel
-Priyanshi Yogeshkumar Patel
+Khusboo Saraf,
+Payal Raj Chaudhary,
+Devanshi Patel,
+Priyanshi Yogeshkumar Patel,
 Imad Altaf
 
 Agenda: 
