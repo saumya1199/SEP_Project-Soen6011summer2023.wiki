@@ -1,8 +1,10 @@
 Subject: Minutes of Progress Meeting 11/07/23
 
+Time: 11 a.m. to 12 p.m.
+
 Venue: Teleconference - Zoom
 
-Minutes taken by: Khusboo Saraf
+Minutes taken by: Khushboo Saraf
 
 Attendee: 
 Saumya Shah, 
