@@ -1,18 +1,17 @@
+Project: Career Services Application
+
 Minutes of Meeting Log
 
-Subject: Minutes of Meeting 09/07/23 
-
-Time: 11 a.m. - 12 p.m.
-
+Subject: Minutes of Meeting 09/07/23
+Time: 11 a.m. – 12 p.m.
 Venue: Teleconference - Zoom
-
 Minutes taken by: Saumya Shah
 
 Attendee: 
-Khushboo Saraf,
-Payal Raj Chaudhary,
-Devanshi Patel,
-Priyanshi Yogeshkumar Patel,
+Khushboo Saraf
+Payal Raj Chaudhary
+Devanshi Patel
+Priyanshi Yogeshkumar Patel
 Imad Altaf
 
 Agenda: 
@@ -29,4 +28,4 @@ MOM:
 •	Discussion about Roles and responsibilities for the project among team members.
 •	Setting up GitHub repository for the project.
 •	Task allocation for Sprint 1 among team members.
-[SEP_Project_Sprint1_Meeting1_09July2023.docx](https://github.com/saumya1199/SEP_Project-Soen6011summer2023/files/12022399/SEP_Project_Sprint1_Meeting1_09July2023.docx)
+[SEP_Project_Sprint1_Meeting1_09July2023.docx](https://github.com/saumya1199/SEP_Project-Soen6011summer2023/files/12022492/SEP_Project_Sprint1_Meeting1_09July2023.docx)
