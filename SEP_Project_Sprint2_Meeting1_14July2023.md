@@ -1,8 +1,11 @@
-Minutes of Meeting Log
+**Minutes of Meeting Log**
 
 Subject: Minutes of Progress Meeting 14/07/23
+
 Time: 11 a.m. – 1 p.m.
+
 Venue: Teleconference - Zoom
+
 Minutes taken by: Payal Raj Chaudhary
 
 Attendee: 
