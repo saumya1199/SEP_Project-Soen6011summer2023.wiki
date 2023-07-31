@@ -21,7 +21,10 @@ Agenda:
   
 
 MOM: 
-•	Reporting progress for Sprint 1 tasks assigned to each team member.
-•	Inquire about any issues encountered by any team member for the allocated tasks.
-•	Reviewed each team members task and gave feedback on it.
-[SEP_Project_Sprint1_Meeting2_11July2023.docx](https://github.com/saumya1199/SEP_Project-Soen6011summer2023/files/12022501/SEP_Project_Sprint1_Meeting2_11July2023.docx)
+• Reporting progress for Sprint 1 tasks assigned to each team member.
+• Inquire about any issues encountered by any team member for the allocated tasks.
+• Reviewed each team members task and gave feedback on it.
+
+[SEP_Project_Sprint1_Meeting2_11July2023.docx](https://github.com/saumya1199/SEP_Project-Soen6011summer2023/files/12210497/SEP_Project_Sprint1_Meeting2_11July2023.docx)
+
+
