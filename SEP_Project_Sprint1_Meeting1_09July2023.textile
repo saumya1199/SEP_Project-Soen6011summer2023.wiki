@@ -31,4 +31,5 @@ MOM:
 •	Discussion about Roles and responsibilities for the project among team members.
 •	Setting up GitHub repository for the project.
 •	Task allocation for Sprint 1 among team members.
+
 [SEP_Project_Sprint1_Meeting1_09July2023.docx](https://github.com/saumya1199/SEP_Project-Soen6011summer2023/files/12022492/SEP_Project_Sprint1_Meeting1_09July2023.docx)
