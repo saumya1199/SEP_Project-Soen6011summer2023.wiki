@@ -16,7 +16,6 @@ Devanshi Patel
 Imad Altaf
 
 Agenda: 
-
 To breakdown task of Sprint 3 functionalities user stories and task allocation among team members.
 To conduct Retrospective meeting of last Sprint.
 To initial environment setup for Continuous Integration.
